@@ -1,7 +1,7 @@
 {
   "id": 123,
   "name": "GKD订阅🚀",
-  "version": 1,
+  "version": 2,
   "author": "Vger",
   "checkUpdateUrl": "./gkd.version.json5",
   "categories": [
@@ -13,27 +13,27 @@
     {
       "key": 2,
       "name": "全屏广告",
-      "enable": false,
+      "enable": true,
     },
     {
       "key": 3,
       "name": "局部广告",
-      "enable": false,
+      "enable": true,
     },
     {
       "key": 4,
       "name": "分段广告",
-      "enable": false,
+      "enable": true,
     },
     {
       "key": 5,
       "name": "功能类",
-      "enable": false,
+      "enable": true,
     },
     {
       "key": 6,
       "name": "其他",
-      "enable": false,
+      "enable": true,
     },
   ],
   "globalGroups": [
